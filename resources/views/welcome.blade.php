@@ -14,16 +14,16 @@
             <x-section-heading>Tags</x-section-heading>
 
             <div class="mt-6 space-x-1">
-                <x-tag>Tag</x-tag>
-                <x-tag>Tag</x-tag>
-                <x-tag>Tag</x-tag>
-                <x-tag>Tag</x-tag>
-                <x-tag>Tag</x-tag>
-                <x-tag>Tag</x-tag>
-                <x-tag>Tag</x-tag>
-                <x-tag>Tag</x-tag>
-                <x-tag>Tag</x-tag>
-                <x-tag>Tag</x-tag>
+                <x-tag>Tags</x-tag>
+                <x-tag>Tags</x-tag>
+                <x-tag>Tags</x-tag>
+                <x-tag>Tags</x-tag>
+                <x-tag>Tags</x-tag>
+                <x-tag>Tags</x-tag>
+                <x-tag>Tags</x-tag>
+                <x-tag>Tags</x-tag>
+                <x-tag>Tags</x-tag>
+                <x-tag>Tags</x-tag>
             </div>
         </section>
     
